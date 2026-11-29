@@ -56,6 +56,8 @@ tags: [wishlist, food, cheat-meals, burgers, casablanca]
 - [ ] Brutt Kitchen Coffee | Restaurant / Coffee & Food | [Instagram](https://www.instagram.com/brutt.kitchen.coffee/?g=5) | [Map](https://www.google.com/maps/search/?api=1&query=Brutt+Kitchen+Coffee+Casablanca)
 - [ ] EURO SNACK ✨🇲🇦 | First smash burger ever 💥 | [Map](https://www.google.com/maps/search/?api=1&query=Euro+Snack+Casablanca)
 - [ ] Bistrot Burger Aïn Sebaâ | Burgers | [Instagram](https://www.instagram.com/bistrot.burger.ainsbaa/) | [Map](https://www.google.com/maps/search/?api=1&query=Bistrot+Burger+Ain+Sebaa+Casablanca)
+- [ ] Acieta | Restaurant / Food | [Instagram](https://www.instagram.com/acieta/?utm_source=chatgpt.com) | [Map](https://www.google.com/maps/search/?api=1&query=Acieta+Casablanca&utm_source=chatgpt.com)
+- [ ] Quick Maroc | Food | [Instagram](https://www.instagram.com/quick.maroc/) | [Map](https://www.google.com/maps/search/?api=1&query=Quick+Maroc+Casablanca)
 
 ### Burger Chains & Fast Food
 
@@ -97,6 +99,7 @@ tags: [wishlist, food, cheat-meals, burgers, casablanca]
 - [ ] Chicken Issam | Chicken & Fast Food | [Instagram](https://www.instagram.com/chickenissam) | [Map](https://www.google.com/maps/search/?api=1&query=Chicken+Issam+Casablanca)
 - [ ] Rapid Crousti | Crispy Chicken & Fast Food | [Instagram](https://www.instagram.com/rapidcrousti.ma/) | [Map](https://www.google.com/maps/search/?api=1&query=Rapid+Crousti+Casablanca)
 - [ ] Kebab Adana 6 | Adana Kebab & Turkish Street Food | [Instagram](https://www.instagram.com/kebab_adana6/) | [Map](https://www.google.com/maps/search/?api=1&query=Kebab+Adana+6+Casablanca)
+- [ ] Patapi | Food | [Instagram](https://www.instagram.com/patapi_/) | [Map](https://www.google.com/maps/search/?api=1&query=Patapi+Casablanca)
 
 ---
 
@@ -138,9 +141,10 @@ tags: [wishlist, food, cheat-meals, burgers, casablanca]
 
 > [!success] Move completed visits here
 
-- [x] Sample Tried Spot
-- [x] Mcdo big mac (not bad)
-- [x] bambo enjoy pack (i liked fried sushi)
+- [x]  Sample Tried Spot
+- [ ] Mcdo big mac (I can give it 6/10)
+- [ ] bambo enjoy pack (i liked fried sushi 8/10)
+- [ ] Acieta Burger gourmete (The quantity was there but its a bit sweet)
 
 ### ⭐ Experience Rating
 
