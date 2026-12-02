@@ -1,7 +1,6 @@
 ---
 tags: [wishlist, food, cheat-meals, burgers, casablanca]
 ---
-
 # 🍔 Food & Cheat Meals Wishlist
 
 > [!tip] Quick Fill Format
@@ -74,6 +73,7 @@ tags: [wishlist, food, cheat-meals, burgers, casablanca]
 
 ## 🥪 Sandwiches, Tacos & Street Food
 
+- [ ] Chawarma Canaan | Shawarma & Sandwiches | [Map](https://www.google.com/maps/search/?api=1&query=Chawarma+Canaan+Casablanca)
 - [ ] Braza Sandwich | 2 Avenue de Tantan, Casablanca | [Instagram](https://www.instagram.com/braza_sandwich/?hl=fr) | [Map](https://www.google.com/maps/search/?api=1&query=Braza+Sandwich+Casablanca)
 - [ ] QuicKebab Mohammedia | Kebabs & Street Food | [Instagram](https://www.instagram.com/quickebab.mohammedia/?hl=fr) | [Map](https://www.google.com/maps/search/?api=1&query=Quickebab+Mohammedia+Morocco)
 - [ ] Fried Officiel | Fried Chicken | [Instagram](https://www.instagram.com/fried.officiel/?hl=fr) | [Map](https://www.google.com/maps/search/?api=1&query=Fried+Officiel+Casablanca)
@@ -120,6 +120,9 @@ tags: [wishlist, food, cheat-meals, burgers, casablanca]
 
 ## 🍦 Desserts & Sweets
 
+- [ ] Laprunelle | Sweets & Desserts | [Map](https://www.google.com/maps/search/?api=1&query=Laprunelle+Casablanca)
+- [ ] The Lucky 13 Bakery | Bakery & Pastries | [Instagram](https://www.instagram.com/the_lucky13bakery/?hl=fr) | [Map](https://www.google.com/maps/search/?api=1&query=The+Lucky+13+Bakery+Casablanca)
+- [ ] Les Merveilles du Pain | Bakery & Pastries | [Instagram](https://www.instagram.com/lesmerveillesdupain/) | [Map](https://www.google.com/maps/search/?api=1&query=Les+Merveilles+du+Pain+Casablanca)
 - [ ] B.Laban (Belaban) | Egyptian Desserts & Sweets | 6 Rue El Kadi Lass, Casablanca | [Map](https://www.google.com/maps/search/?api=1&query=BLaban+6+Rue+El+Kadi+Lass+Casablanca)
 - [ ] Scoops Maroc | Ice Cream & Treats | [Instagram](https://www.instagram.com/scoopsmaroc/) | [Map](https://www.google.com/maps/search/?api=1&query=Scoops+Maroc+Casablanca)
 - [ ] Choco Chino | Coffee & Desserts | [Instagram](https://www.instagram.com/chocochino.ma/) / [Glovo](https://glovoapp.com/fr/ma/casablanca/choco-chino-cas/) | [Map](https://www.google.com/maps/search/?api=1&query=Choco+Chino+Casablanca)
