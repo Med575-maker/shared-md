@@ -148,6 +148,7 @@ tags: [wishlist, food, cheat-meals, burgers, casablanca]
 - [ ] Mcdo big mac (I can give it 6/10)
 - [ ] bambo enjoy pack (i liked fried sushi 8/10)
 - [ ] Acieta Burger gourmete (The quantity was there but its a bit sweet)
+- [ ] Chickn'nash nash burger 9/10 (quality and price)
 
 ### ⭐ Experience Rating
 
