@@ -27,6 +27,12 @@ tags: [wishlist, coffee, cafes, dates, casablanca]
 
 ---
 
+## 📌 To Check Out
+
+- [ ] Haroun Coffee | Spotted in media; location and details to verify
+
+---
+
 ## 🌹 Beautiful Atmosphere & Special Dates
 
 - [ ] La Sqala | Old Medina | Traditional Moroccan garden, greenery & beautiful terraces
@@ -67,3 +73,7 @@ tags: [wishlist, coffee, cafes, dates, casablanca]
 ### ❤️ Favorite Cafés
 
 -
+
+### 📍 Visited
+
+- [ ]
